@@ -1,0 +1,2 @@
+# Real-Time-Eye-Contact-Tracker-using-AI-and-Computer-Vision
+A real-time AI-powered proctoring system that tracks eye contact, head pose, and background activity using computer vision, audio analysis, and process monitoring. Features include gaze detection, multiple face detection, noise level alerts, suspicious process tagging, evidence capture, and JSON reporting — all in a modern CustomTkinter dashboard.
