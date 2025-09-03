@@ -1,0 +1,6 @@
+@echo off
+echo Activating virtual environment...
+call veno\Scripts\activate.bat
+echo Running ROEM.py with venv Python...
+python ROEM.py
+pause
