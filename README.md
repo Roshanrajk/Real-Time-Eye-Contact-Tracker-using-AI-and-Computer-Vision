@@ -51,8 +51,8 @@ reports/         # Session reports in JSON (auto-created)
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/ultimate-proctor.git
-cd ultimate-proctor
+git clone https://github.com/Roshanrajk/Real-Time-Eye-Contact-Tracker-using-AI-and-Computer-Vision.git
+cd Real-Time-Eye-Contact-Tracker-using-AI-and-Computer-Vision
 ```
 
 ### 2. Create a virtual environment (recommended)
@@ -91,7 +91,7 @@ pip install opencv-python mediapipe customtkinter pillow sounddevice numpy psuti
 
 Run the dashboard:
 ```bash
-python Ultimate.py
+python ROEM.py
 ```
 
 ### Workflow
